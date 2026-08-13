@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Dashboard | Edumuvi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        
+        <div class="brand">
+            <img src="logo.jpg" class="brand-mark" alt="Edumuvi">
+            <div>Edumuvi<small>Learn your way</small></div>
+        </div>
+        
+        <div class="header-actions">
+            <button id="themeBtn" class="icon-btn" title="Toggle theme">🌙</button>
+            <button class="link-btn" onclick="logout()">Logout</button>
+        </div>
+    
+    </header>
+    
+    <main class="page">
+        <section class="welcome card">
+            <div class="dashboard-student">
+                <img id="studentImage" class="student-avatar" alt="Student learning">
+                
+                <div><p class="eyebrow">Student dashboard</p><h1 id="studentName">Student</h1><p id="studentInfo" class="muted"></p></div>
+            </div>
+            
+            <a class="btn" href="class.html">Start Learning →</a>
+        </section>
+        
+        <div class="stats">
+            <div class="stat">
+                <span>📚</span>
+                
+                <strong id="progressCount">0</strong>
+                
+                <small>Lessons completed</small>
+            </div>
+            
+            <div class="stat">
+                <span>🎯</span>
+                
+                <strong id="quizCount">0</strong>
+                
+                <small>Quiz attempts</small>
+            </div>
+
+            <div class="stat">
+                <span>🔥</span>
+                
+                <strong id="streakCount">1</strong>
+                
+                <small>Day streak</small>
+            </div>
+            
+            <div class="stat">
+                <span>🏆</span>
+                
+                <strong id="averageScore">0%</strong>
+                
+                <small>Average quiz score</small>
+            </div>
+        
+        </div>
+        
+        <section class="card">
+            <div class="section-head">
+                <div><p class="eyebrow">Continue</p><h2>Pick up where you left off</h2></div>
+            </div>
+
+            <div class="continue">
+                <div class="continue-main"><div class="continue-icon">🎓</div>
+                
+                <div><h3 id="continueTopic">Start your first lesson</h3><p id="continueSubject" class="muted">Choose a class and topic to begin.</p></div>
+            </div>
+            
+            <button id="continueBtn" class="btn">Continue →</button>
+        </div>
+        </section>
+        
+        <div class="grid3"><div class="feature"><div class="feature-icon">📖</div><h3>Smart Notes</h3><p class="muted">Clear explanations, key points and examples designed for quick revision.</p></div><div class="feature"><div class="feature-icon">🎬</div><h3>Video Learning</h3><p class="muted">Jump to educational video searches for the exact topic you are studying.</p></div><div class="feature"><div class="feature-icon">🎵</div><h3>Memory Music</h3><p class="muted">Play the real MP3 assigned to the selected class, subject and topic.</p></div></div><br><section class="card"><div class="section-head"><div><p class="eyebrow">Your activity</p><h2>Recent quiz scores</h2></div></div><div id="recentScores"></div></section><section class="card tip"><strong>💡 Today's study coach</strong><p id="todayTip" class="muted"></p></section><footer class="footer">Edumuvi • Competition prototype • Your learning, your way.</footer></main><script src="app.js"></script><script>requireLogin();renderDashboard();</script></body></html>
